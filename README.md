@@ -1,20 +1,54 @@
-BookBazaar – Homepage Development
+# BookBazaar
 
-Branch
+## Project Overview
 
-"feature/homepage"
+BookBazaar is a web-based book marketplace project developed collaboratively by a team of students. The project aims to provide a user-friendly platform for browsing and purchasing books.
 
-Completed Tasks
+## Technologies Used
 
-- Created the homepage using "index.php".
-- Added website styling using "assets/css/style.css".
-- Designed the homepage layout and appearance.
+- HTML
+- CSS
+- JavaScript
+- PHP
 
-Files Created / Updated
+## Project Modules
 
-- "index.php" – Homepage structure and content.
-- "assets/css/style.css" – Homepage styling and design.
+- Homepage
+- User Authentication
+- Book Catalogue
+- Shopping Cart
+- Order Management
+- Admin Panel
 
-Status
+## Development Progress
 
-Homepage development completed. Ready for review and integration into the "dev" branch.
+- [x] Homepage development
+- [x] Header and footer layout
+- [x] Website styling
+- [x] JavaScript menu functionality
+- [ ] Integration of remaining modules
+- [ ] System testing
+- [ ] Final deployment
+
+## Branch Management
+
+- `main` - Main project branch.
+- Feature branches - Individual module development.
+
+Each team member develops their assigned module in a separate branch. Changes are integrated into the main branch through pull requests.
+
+## How to Run Locally
+
+1. Clone or download the repository.
+2. Install XAMPP.
+3. Place the project folder inside the `htdocs` directory.
+4. Start Apache from the XAMPP Control Panel.
+5. Open the project using localhost in your browser.
+
+## Contributors
+
+Developed collaboratively by the BookBazaar project team.
+
+## Project Status
+
+Currently under development.
