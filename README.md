@@ -1,11 +1,20 @@
-# BookBazaar
+BookBazaar – Homepage Development
 
-A collaborative online book marketplace.
+Branch
 
-## Project Description
+"feature/homepage"
 
-BookBazaar is a platform for buying and selling books.
+Completed Tasks
 
-## Team
+- Created the homepage using "index.php".
+- Added website styling using "assets/css/style.css".
+- Designed the homepage layout and appearance.
 
-College Project Team
+Files Created / Updated
+
+- "index.php" – Homepage structure and content.
+- "assets/css/style.css" – Homepage styling and design.
+
+Status
+
+Homepage development completed. Ready for review and integration into the "dev" branch.
